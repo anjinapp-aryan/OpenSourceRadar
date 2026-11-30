@@ -62,6 +62,13 @@ export default function Methodology() {
         </div>
       </div>
 
+      <h2 style={{ marginTop: 40 }}>AI Essentials</h2>
+      <p>
+        A separate view of widely used, stable AI repositories, ranked by total stars instead of momentum. A repository qualifies when it is classified AI, has at
+        least 5,000 stars, is at least one year old, was pushed within the last 60 days, and is not archived. Awesome lists, courses, tutorials, books and prompt
+        collections are left out by fixed name and description rules. The view changes no score, label or category.
+      </p>
+
       <h2 style={{ marginTop: 40 }}>Labels</h2>
       <div className="defs">
         <div className="panel">
